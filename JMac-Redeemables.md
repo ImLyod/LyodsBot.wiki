@@ -4,8 +4,6 @@
 
 ## Twitch Related
 
-![image](https://i.imgur.com/SVsa1wz.gif)
-
 `!r raid <name>`
 > Choose who to raid. Please make sure the user is live.
 
@@ -52,8 +50,6 @@
 
 ## Game Related
 
-![image](https://i.imgur.com/SVsa1wz.gif)
-
 `!r 1v1`
 > Get a chance to 1v1 JMac!
 
@@ -66,8 +62,6 @@
 ![image](https://i.imgur.com/SVsa1wz.gif)
 
 ## Social Related
-
-![image](https://i.imgur.com/SVsa1wz.gif)
 
 `!r Twitch`
 > Get JMac to follow you on Twitch.
@@ -91,8 +85,6 @@
 
 ## Other
 
-![image](https://i.imgur.com/SVsa1wz.gif)
-
 `!r Merch`
 > LIMITED - Want a Free JMac merch? Redeem this.
 
@@ -110,3 +102,5 @@
 
 `!r jumpqueue>`
 > Don't wanna wait in queue? Jump up 1 spot in the queue.
+
+![image](https://i.imgur.com/SVsa1wz.gif)
