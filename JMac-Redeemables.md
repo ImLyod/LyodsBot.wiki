@@ -98,7 +98,9 @@ Want your very own chat commands?
 `!r Jumpqueue` `200`
 Don't wanna wait in queue? Jump up 1 spot in the queue.
 
+
 ***
+
 
 ## Allowed Links
 
@@ -114,3 +116,9 @@ Don't wanna wait in queue? Jump up 1 spot in the queue.
 * [Vimeo](Vimeo.com)
 * [Imgur](Imgur.com)
 * [Gyazo](Gyazo.com)
+
+
+***
+
+
+![AVATAR](https://user-images.githubusercontent.com/35439005/131016224-160c652c-4d69-4ca4-8016-114d99b6c33f.png)
