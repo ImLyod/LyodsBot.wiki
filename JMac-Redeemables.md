@@ -101,19 +101,17 @@ Don't wanna wait in queue? Jump up 1 spot in the queue.
 ## Allowed Links
 
 **Only Links from these websites are allowed.**
-* [Twitch](Twitch.tv)
-* [Youtube](Youtube.com)
-* [Tiktok](TikTok.com)
-* [Twitter](Twitter.com)
-* [Instagram](Instagram.com)
-* [Reddit](Reddit.com)
-* [Streamable](Streamable.com)
-* [Medal](Medal.tv)
-* [Vimeo](Vimeo.com)
-* [Imgur](Imgur.com)
-* [Gyazo](Gyazo.com)
-
-[test](https://www.twitch.tv/)
+* [Twitch](https://www.Twitch.tv)
+* [Youtube](https://www.Youtube.com)
+* [Tiktok](https://www.TikTok.com)
+* [Twitter](https://www.Twitter.com)
+* [Instagram](https://www.Instagram.com)
+* [Reddit](https://www.Reddit.com)
+* [Streamable](https://www.Streamable.com)
+* [Medal](https://www.Medal.tv)
+* [Vimeo](https://www.Vimeo.com)
+* [Imgur](https://www.Imgur.com)
+* [Gyazo](https://www.Gyazo.com)
 
 
 ***
