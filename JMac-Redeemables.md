@@ -24,7 +24,7 @@ Become a stream VIP!
 Want a shoutout? Redeem this.
 
 `!r React <Link>` `1500`
-Want JMac to react to something? Only trusted links allowed, [click here](https://github.com/ImLyod/LyodsBot/wiki/JMac-Redeemables#Links) for more info.
+Want JMac to react to something? Only trusted links allowed, [click here]https://github.com/ImLyod/LyodsBot/wiki/JMac-Redeemables#allowed-links) for more info.
 
 `!r Break` `1250`
 You think JMac needs a little break? Redeem this.
@@ -36,7 +36,7 @@ You think JMac needs hydrate? Redeem this.
 Wanna know if JMac can get any uglier? Redeem this.
 
 `!r Demo <Link>` `10000`
-Want JMac to review your gameplay and help you get out of Iron? Only trusted links allowed, [click here](https://github.com/ImLyod/LyodsBot/wiki/JMac-Redeemables#Links) for more info.
+Want JMac to review your gameplay and help you get out of Iron? Only trusted links allowed, [click here](https://github.com/ImLyod/LyodsBot/wiki/JMac-Redeemables#allowed-links) for more info.
 
 `!r Sleep` `5500`
 You ever want to see JMac sleep cause you're weird like that? Redeem this. 
