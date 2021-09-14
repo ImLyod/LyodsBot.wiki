@@ -15,7 +15,7 @@ Want to put someone on timeout?
 Scare the shit out of JMac.
 
 `!r Gift` `7500`
-Redeem a free subscription to JMac!
+Redeem a free subscription!
 
 `!r Vip` `25000`
 Become a stream VIP!
