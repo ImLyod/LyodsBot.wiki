@@ -99,7 +99,7 @@ LIMITED - Want a Free $10 Valorant giftcard? Redeem this.
 `!r Entry` `5000`
 Giveaway entry.
 
-`!r Role <RoleName<Color>` `35000`
+`!r Role <RoleName> <Color>` `35000`
 Want your very own Discord Role?
 
 `!r Command` `12000`
