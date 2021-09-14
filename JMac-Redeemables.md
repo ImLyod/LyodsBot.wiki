@@ -3,8 +3,6 @@
 `Command` `Total cost`
 Command Description.
 
-![image](https://i.imgur.com/SVsa1wz.gif)
-
 ## Twitch Related
 
 `!r Raid <name>` `3000`
@@ -49,8 +47,6 @@ Want to change the stream title? Nothing innapropriate or against TOS.
 `!r Sign` `13000`
 Want to be added to the sign?
 
-![image](https://i.imgur.com/SVsa1wz.gif)
-
 ## Game Related
 
 `!r 1v1` `4000`
@@ -61,8 +57,6 @@ If you don't wanna see JMac play a specific agent for a game, redeem this.
 
 `!r Add` `10000`
 Want JMac to add you on his main account?
-
-![image](https://i.imgur.com/SVsa1wz.gif)
 
 ## Social Related
 
@@ -84,8 +78,6 @@ Get JMac to follow you on Youtube.
 `!r Tweet <Message>` `20000`
 Get JMac to tweet something.
 
-![image](https://i.imgur.com/SVsa1wz.gif)
-
 ## Other
 
 `!r Merch` `50000`
@@ -105,5 +97,3 @@ Want your very own chat commands?
 
 `!r Jumpqueue` `200`
 Don't wanna wait in queue? Jump up 1 spot in the queue.
-
-![image](https://i.imgur.com/SVsa1wz.gif)
