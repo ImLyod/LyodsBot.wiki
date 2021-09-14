@@ -23,7 +23,7 @@ Become a stream VIP!
 `!r Clout` `15000`
 Want a shoutout? Redeem this.
 
-`!r React` `1500`
+`!r React <Youtube/Twitch/Reddit/Twitter/Tiktok Link>` `1500`
 Want JMac to react to something? Redeem this.
 
 `!r Break` `1250`
@@ -35,7 +35,7 @@ You think JMac needs hydrate? Redeem this.
 `!r Glass` `1750`
 Wanna know if JMac can get any uglier? Redeem this.
 
-`!r Demo <Youtube/Twitch Vod>` `10000`
+`!r Demo <Youtube/Twitch/Reddit/Twitter/Tiktok Link>` `10000`
 Want JMac to review your gameplay and help you get out of Iron?
 
 `!r Sleep` `5500`
