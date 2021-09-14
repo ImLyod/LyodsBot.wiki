@@ -24,7 +24,7 @@ Become a stream VIP!
 Want a shoutout? Redeem this.
 
 `!r React <Link>` `1500`
-Want JMac to react to something? Only trusted links allowed, [click here]https://github.com/ImLyod/LyodsBot/wiki/JMac-Redeemables#allowed-links) for more info.
+Want JMac to react to something? Only trusted links allowed, [click here](https://github.com/ImLyod/LyodsBot/wiki/JMac-Redeemables#allowed-links) for more info.
 
 `!r Break` `1250`
 You think JMac needs a little break? Redeem this.
