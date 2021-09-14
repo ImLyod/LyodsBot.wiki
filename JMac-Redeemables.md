@@ -1,5 +1,3 @@
-# List of all redeemable commands for JMac's Bot
-
 **Format:**
 
 `Command` `Total cost`
