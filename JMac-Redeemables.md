@@ -4,46 +4,46 @@
 
 ## Twitch Related
 
-`!r raid <name>`
+`!r Raid <name>`
 Choose who to raid. Please make sure the user is live.
 
-`!r shut <name>`
+`!r Shut <name>`
 Want to put someone on timeout?
 
-`!r spook`
+`!r Spook`
 Scare the shit out of JMac.
 
-`!r gift`
+`!r Gift`
 Redeem a free subscription to JMac!
 
-`!r vip`
+`!r Vip`
 Become a stream VIP!
 
-`!r clout`
+`!r Clout`
 Want a shoutout? Redeem this.
 
-`!r react`
+`!r React`
 Want JMac to react to something? Redeem this.
 
-`!r break`
+`!r Break`
 You think JMac needs a little break? Redeem this.
 
-`!r water`
+`!r Water`
 You think JMac needs hydrate? Redeem this.
 
-`!r glass`
+`!r Glass`
 Wanna know if JMac can get any uglier? Redeem this.
 
-`!r demo <Youtube/Twitch Vod>`
+`!r Demo <Youtube/Twitch Vod>`
 Want JMac to review your gameplay and help you get out of Iron?
 
-`!r sleep`
+`!r Sleep`
 You ever want to see JMac sleep cause you're weird like that? Redeem this. 
 
-`!r title <Title>`
+`!r Title <Title>`
 Want to change the stream title? Nothing innapropriate or against TOS.
 
-`!r sign`
+`!r Sign`
 Want to be added to the sign?
 
 ![image](https://i.imgur.com/SVsa1wz.gif)
@@ -56,7 +56,7 @@ Get a chance to 1v1 JMac!
 `!r BanAgent`
 If you don't wanna see JMac play a specific agent for a game, redeem this.
 
-`!r add`
+`!r Add`
 Want JMac to add you on his main account?
 
 ![image](https://i.imgur.com/SVsa1wz.gif)
@@ -100,7 +100,7 @@ Want your very own Discord Role?
 `!r Command`
 Want your very own chat commands?
 
-`!r jumpqueue`
+`!r Jumpqueue`
 Don't wanna wait in queue? Jump up 1 spot in the queue.
 
 ![image](https://i.imgur.com/SVsa1wz.gif)
