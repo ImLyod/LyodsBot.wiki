@@ -32,7 +32,7 @@ You think JMac needs hydrate? Redeem this.
 `!r Glass` `1750`
 Wanna know if JMac can get any uglier? Redeem this.
 
-`!r Demo <Link>` `10000`
+`!r Demo` `10000`
 Want JMac to review your gameplay? Only trusted links allowed, [click here](https://github.com/ImLyod/LyodsBot/wiki/JMac-Redeemables#allowed-links) for more info.
 
 `!r Sleep` `5500`
