@@ -99,7 +99,7 @@ Want your very own chat commands?
 Don't wanna wait in queue? Jump up 1 spot in the queue.
 
 `!r ballscheck` `0`
-Get a chance to check JMacs balls for anything.
+Get a chance to check JMacs balls for anything or even give him a prostate exam, depends on the mood.
 
 ## Allowed Links
 
