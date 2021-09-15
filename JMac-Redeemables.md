@@ -89,7 +89,7 @@ Giveaway entry.
 `!r Role <RoleName>` `35000`
 Want your very own Discord Role?
 
-`!r Command` `12000`
+`!r Command <CommandName> <Response>` `12000`
 Want your very own chat commands?
 
 `!r Jumpqueue` `200`
