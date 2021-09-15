@@ -98,6 +98,9 @@ Want your very own chat commands?
 `!r Jumpqueue` `200`
 Don't wanna wait in queue? Jump up 1 spot in the queue.
 
+`!r ballscheck` `0`
+Get a chance to check JMacs balls for anything.
+
 ## Allowed Links
 
 **Only Links from these websites are allowed.**
