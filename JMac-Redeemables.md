@@ -35,7 +35,7 @@ Wanna know if JMac can get any uglier? Redeem this.
 `!r Demo` `10000`
 Want JMac to review your gameplay? Only trusted links allowed, [click here](https://github.com/ImLyod/LyodsBot/wiki/JMac-Redeemables#allowed-links) for more info.
 
-`!r Sleep` `5500`
+`!r Sleep` `100000`
 You ever want to see JMac sleep cause you're weird like that? Redeem this. 
 
 `!r Title <Title>` `5500`
